@@ -1,0 +1,115 @@
+Data Quality Report - 2026-06-21 23:18:17
+==================================================
+
+Processing File: Axis_Bluechip.csv
+------------------------------
+  Shape: (3579, 2)
+  Data Types:
+date     object
+nav     float64
+  First 5 Rows:
+         date      nav
+0  2012-12-31  23.9920
+1  2013-01-01  23.9979
+2  2013-01-02  24.0036
+3  2013-01-03  24.0092
+4  2013-01-04  24.0147
+  Missing Values Count: 0
+  Duplicate Rows Count: 0
+
+Processing File: HDFC_Top_100_Direct.csv
+------------------------------
+  Shape: (3105, 2)
+  Data Types:
+date     object
+nav     float64
+  First 5 Rows:
+         date      nav
+0  2013-11-18  13.0894
+1  2013-11-19  13.1068
+2  2013-11-20  12.9549
+3  2013-11-21  12.7957
+4  2013-11-22  12.7775
+  Missing Values Count: 0
+  Duplicate Rows Count: 0
+
+Processing File: ICICI_Bluechip.csv
+------------------------------
+  Shape: (3321, 2)
+  Data Types:
+date     object
+nav     float64
+  First 5 Rows:
+         date      nav
+0  2013-01-02  15.0253
+1  2013-01-03  15.0737
+2  2013-01-04  15.0702
+3  2013-01-07  15.0913
+4  2013-01-08  15.1146
+  Missing Values Count: 0
+  Duplicate Rows Count: 0
+
+Processing File: Kotak_Bluechip.csv
+------------------------------
+  Shape: (3315, 2)
+  Data Types:
+date     object
+nav     float64
+  First 5 Rows:
+         date      nav
+0  2013-01-07  30.6076
+1  2013-01-08  30.6239
+2  2013-01-09  30.6492
+3  2013-01-10  30.6784
+4  2013-01-11  30.6305
+  Missing Values Count: 0
+  Duplicate Rows Count: 0
+
+Processing File: Nippon_Large_Cap.csv
+------------------------------
+  Shape: (3312, 2)
+  Data Types:
+date     object
+nav     float64
+  First 5 Rows:
+         date      nav
+0  2013-01-02  14.6967
+1  2013-01-03  14.7305
+2  2013-01-04  14.8037
+3  2013-01-07  14.7718
+4  2013-01-08  14.7197
+  Missing Values Count: 0
+  Duplicate Rows Count: 0
+
+Processing File: SBI_Bluechip.csv
+------------------------------
+  Shape: (3250, 2)
+  Data Types:
+date     object
+nav     float64
+  First 5 Rows:
+         date       nav
+0  2013-01-02  103.0059
+1  2013-01-03  103.0306
+2  2013-01-04  103.0619
+3  2013-01-07  103.1408
+4  2013-01-08  103.1663
+  Missing Values Count: 0
+  Duplicate Rows Count: 0
+
+
+==================================================
+Overall Data Quality Summary
+==================================================
+Total Files Processed: 6
+Total Records Across All Files: 19882
+Total Missing Values Across All Files: 0
+Total Duplicate Records Across All Files: 0
+
+Detailed summary for each file:
+  - File: Axis_Bluechip.csv, Shape: (3579, 2), Missing: 0, Duplicates: 0
+  - File: HDFC_Top_100_Direct.csv, Shape: (3105, 2), Missing: 0, Duplicates: 0
+  - File: ICICI_Bluechip.csv, Shape: (3321, 2), Missing: 0, Duplicates: 0
+  - File: Kotak_Bluechip.csv, Shape: (3315, 2), Missing: 0, Duplicates: 0
+  - File: Nippon_Large_Cap.csv, Shape: (3312, 2), Missing: 0, Duplicates: 0
+  - File: SBI_Bluechip.csv, Shape: (3250, 2), Missing: 0, Duplicates: 0
